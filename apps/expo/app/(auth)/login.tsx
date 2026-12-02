@@ -1,4 +1,4 @@
-import { LoginScreen } from 'app/features/auth/login/screen'
+import { LoginScreen } from '@repo/app/features'
 
 export default function Login() {
   return <LoginScreen />

@@ -21,7 +21,7 @@ const nextConfig = {
   },
   transpilePackages: [
     '@expo/vector-icons',
-    'app',
+    '@repo/app',
     'expo',
     'moti',
     'nativewind',
@@ -33,7 +33,8 @@ const nextConfig = {
     'solito'
   ],
   experimental: {
-    forceSwcTransforms: true
+    forceSwcTransforms: true,
+    optimizePackageImports: ['@repo/app']
   }
 }
 

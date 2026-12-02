@@ -1,8 +1,7 @@
 import { WebView as RNWebView } from 'react-native-webview'
 
 const baseURL = 'http://localhost:3000'
-export default function WebView({ path }) {
-  console.log('WebView', { path, baseURL })
+export function WebView({ path }) {
   return (
     <RNWebView
       source={{

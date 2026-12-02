@@ -1,4 +1,4 @@
-import 'app/config/tailwind/global.css'
+import '@repo/app/config/tailwind/global.css'
 import { Slot } from 'expo-router'
 import { LogBox, Text } from 'react-native'
 

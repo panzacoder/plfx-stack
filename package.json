@@ -25,16 +25,19 @@
     "native": "turbo run dev --filter expo-app",
     "web": "turbo run dev --filter next-app",
     "web:sb": "pnpm run --dir=apps/next storybook",
-    "format": "prettier --write .",
-    "postinstall": "patch-package"
+    "format": "prettier --write ."
   },
   "resolutions": {
-    "react-native-reanimated": "3.6.2",
-    "@react-native/assets-registry": "^0.74.0"
+    "react-native-reanimated": "3.6.2"
   },
   "nohoist": [
     "**/expo-router",
     "**/expo-router/**"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "pnpm": {
+    "patchedDependencies": {
+      "@react-native/assets-registry@0.73.1": "patches/@react-native__assets-registry@0.73.1.patch"
+    }
+  }
 }

@@ -1,6 +1,6 @@
 import { Tabs } from 'expo-router/tabs'
 
-import { SplashBackground } from 'app/ui/splash-background'
+import { SplashBackground } from '@repo/app/features'
 import MyTabBar from 'app/ui/tab-bar'
 
 export default function Root() {

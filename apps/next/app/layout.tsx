@@ -1,9 +1,9 @@
 /** @jsxImportSource react */
 import 'raf/polyfill'
 import 'setimmediate'
-import 'app/config/tailwind/global.css'
+import '@repo/app/config/tailwind/global.css'
 
-import { Provider } from 'app/provider'
+import { Provider } from '@repo/app/provider'
 export default function RootLayout({
   children
 }: {

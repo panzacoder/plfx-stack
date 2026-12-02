@@ -5,5 +5,8 @@ module.exports = {
       rootDir: 'apps/next/'
     }
   },
+  rules: {
+    "import/no-default-export": "error",
+  },
   root: true
 }

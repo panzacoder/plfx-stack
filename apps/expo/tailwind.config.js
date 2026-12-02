@@ -1,6 +1,6 @@
 // @ts-check
 
-const { theme } = require('app/config/tailwind/theme')
+const { theme } = require('@repo/app/config/tailwind/theme')
 
 /**
  * @type {import('tailwindcss').Config}

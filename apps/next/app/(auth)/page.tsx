@@ -1,6 +1,6 @@
 /** @jsxImportSource react */
 
-import { SplashScreen } from 'app/features/splash/screen'
+import { SplashScreen } from '@repo/app/features'
 export default function RootPage() {
   return (
     <div>

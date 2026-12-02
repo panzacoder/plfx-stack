@@ -1,5 +1,15 @@
 {
   "extends": "../../tsconfig",
+  "compilerOptions": {
+    "strictNullChecks": true,
+    "jsxImportSource": "nativewind",
+    "strict": false,
+    "jsx": "preserve"
+    "baseUrl": ".",
+    "paths": {
+      "app/*": ["./*"]
+    }
+  },
   "include": [
     "nativewind-env.d.ts",
     "rnw-overrides.d.ts",

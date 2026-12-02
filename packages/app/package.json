@@ -1,7 +1,16 @@
 {
   "version": "0.0.0",
-  "name": "app",
-  "main": "index.ts",
+  "name": "@repo/app",
+  "exports": {
+    "./config/tailwind/theme": "./config/tailwind/theme.js",
+    "./config/tailwind/global.css": "./config/tailwind/global.css",
+    "./provider": "./provider",
+    "./features": "./features"
+  },
+  "types": [
+    "./provider",
+    "./features"
+  ],
   "dependencies": {
     "@expo/vector-icons": "^14.0.0",
     "react-native-vector-icons": "^10.0.3",

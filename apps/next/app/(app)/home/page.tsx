@@ -1,6 +1,6 @@
 /** @jsxImportSource react */
 
-import { HomeScreen } from 'app/features/home/screen'
+import { HomeScreen } from '@repo/app/features'
 
 export default function Login() {
   return <HomeScreen />

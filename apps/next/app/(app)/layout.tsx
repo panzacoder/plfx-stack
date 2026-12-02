@@ -1,8 +1,8 @@
 /** @jsxImportSource react */
 
-import { SplashBackground } from 'app/ui/splash-background'
+import { SplashBackground } from '@repo/app/features'
 import Link from 'next/link'
-import { cn } from 'app/ui/utils'
+import { cn } from '@repo/app/ui/utils'
 import Image from 'next/image'
 
 function MainNav({ className, ...props }: React.HTMLAttributes<HTMLElement>) {

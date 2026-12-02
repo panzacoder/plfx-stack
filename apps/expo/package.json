@@ -3,7 +3,7 @@
   "main": "expo-router/entry",
   "version": "1.0.0",
   "dependencies": {
-    "app": "*",
+    "@repo/app": "workspace:*",
     "expo": "^50.0.5",
     "expo-image": "1.10.6",
     "expo-linking": "~6.2.2",
@@ -27,7 +27,7 @@
     "typescript": "^5.3.3"
   },
   "scripts": {
-    "dev": "expo start",
+    "dev": "expo start --ios",
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",

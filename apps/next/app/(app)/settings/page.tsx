@@ -1,6 +1,6 @@
 /** @jsxImportSource react */
 
-import { Typography } from 'app/ui/typography'
+import { Typography } from '@repo/app/ui/typography'
 
 export default function Settings() {
   return (
